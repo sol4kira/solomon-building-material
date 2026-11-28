@@ -27,6 +27,7 @@ export const en = {
   "common.all": "All",
   "common.callShop": "Call",
   "common.modalClose": "Close product details dialog",
+  "common.viewFullImage": "Click to enlarge",
   "common.modalPartOf": "Part of {name} collection",
   "common.modalOptionsLabel": "Available Types & Options ({count}):",
   "common.or": "or",

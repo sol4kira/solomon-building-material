@@ -1306,6 +1306,151 @@
 }
 
 /* ==========================================================================
+   Image Lightbox Modal (Centered Full-Image View)
+   ========================================================================== */
+.modal-media-clickable {
+  cursor: zoom-in;
+  position: relative;
+  overflow: hidden;
+  transition: opacity var(--transition-fast);
+}
+
+.modal-media-clickable:hover {
+  opacity: 0.96;
+}
+
+.modal-media-zoom-hint {
+  position: absolute;
+  bottom: 0.75rem;
+  right: 0.75rem;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  pointer-events: none;
+  transition: all var(--transition-fast);
+  box-shadow: none;
+}
+
+.modal-media-clickable:hover .modal-media-zoom-hint {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+}
+
+.image-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(30, 20, 14, 0.88);
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: fadeIn 0.15s ease-out;
+  cursor: zoom-out;
+}
+
+.image-lightbox-content {
+  position: relative;
+  max-width: min(92vw, 920px);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+}
+
+.image-lightbox-media {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 80vh;
+}
+
+.image-lightbox-img {
+  max-width: 100%;
+  max-height: 74vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-xs);
+  display: block;
+}
+
+.image-lightbox-close {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 36px;
+  height: 36px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  z-index: 10;
+  box-shadow: none;
+}
+
+.image-lightbox-close:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+  transform: scale(1.05);
+}
+
+.image-lightbox-caption {
+  margin-top: 0.75rem;
+  background-color: rgba(30, 20, 14, 0.82);
+  color: var(--color-white);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  text-align: center;
+  max-width: 90%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .image-lightbox-overlay {
+    padding: 0.75rem;
+  }
+  .image-lightbox-close {
+    top: -8px;
+    right: -8px;
+    width: 32px;
+    height: 32px;
+  }
+  .image-lightbox-media {
+    padding: 0.5rem;
+    max-height: 75vh;
+  }
+  .image-lightbox-img {
+    max-height: 70vh;
+  }
+}
+
+/* ==========================================================================
    About Page Components
    ========================================================================== */
 .about-hero {

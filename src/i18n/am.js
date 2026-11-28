@@ -29,6 +29,7 @@ export const am = {
   "common.all": "ሁሉንም", // TODO: translate
   "common.callShop": "ይደውሉ", // TODO: translate
   "common.modalClose": "የምርት ዝርዝር መረጃውን ይዝጉ", // TODO: translate
+  "common.viewFullImage": "Click to enlarge", // TODO: translate
   "common.modalPartOf": "የ{name} ክፍል", // TODO: translate
   "common.modalOptionsLabel": "ያሉት አይነቶች እና አማራጮች({count}):", // TODO: translate
   "common.or": "ወይም", // TODO: translate
