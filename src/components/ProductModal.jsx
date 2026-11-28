@@ -78,7 +78,7 @@ export default function ProductModal({ product, initialOptionId, onClose }) {
 
         <div className="modal-grid">
           {/* Modal Left: Product / Option Image */}
-          <div className="modal-media" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#FAF7F2', minHeight: '320px', padding: '1.5rem' }}>
+          <div className="modal-media" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--color-off-white)', minHeight: '320px', padding: '1.5rem' }}>
             <ImageWithFallback
               key={currentImage} // Force clean transition when image changes
               src={currentImage}

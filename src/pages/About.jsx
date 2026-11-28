@@ -104,7 +104,7 @@ export default function About() {
                 src={midoSealerImg}
                 alt="Wood paints, siller, lacquer, and finishing supplies"
                 fallbackText="Finishing Materials Collection"
-                style={{ width: '100%', height: '100%', objectFit: 'contain', background: '#FAF7F2' }}
+                style={{ width: '100%', height: '100%', objectFit: 'contain', background: 'var(--color-off-white)' }}
               />
             </div>
           </div>

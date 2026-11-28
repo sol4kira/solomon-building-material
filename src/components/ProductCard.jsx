@@ -30,7 +30,7 @@ export default function ProductCard({ product, onSelect }) {
       <div 
         className="product-card-media" 
         onClick={() => onSelect && onSelect(product)}
-        style={{ cursor: onSelect ? 'pointer' : 'default', backgroundColor: '#FAF7F2' }}
+        style={{ cursor: onSelect ? 'pointer' : 'default', backgroundColor: 'var(--color-off-white)' }}
       >
         <ImageWithFallback
           src={image}

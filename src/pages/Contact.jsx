@@ -63,7 +63,7 @@ export default function Contact() {
 
           {/* Item 2: WhatsApp & Telegram */}
           <div className="contact-card">
-            <div className="contact-card-icon" style={{ backgroundColor: '#E7F9EE', color: '#25D366' }}>
+            <div className="contact-card-icon">
               <MessageSquare size={22} />
             </div>
             <h2 className="contact-card-title">{t('contact.cardMessagingTitle')}</h2>
