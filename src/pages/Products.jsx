@@ -98,7 +98,6 @@ export default function Products() {
       <div className="container">
         {/* Page Heading & Introduction */}
         <div style={{ maxWidth: '780px', marginBottom: '2.5rem' }}>
-          <span className="section-eyebrow">{t('products.eyebrow')}</span>
           <h1 className="section-title" style={{ fontSize: 'clamp(2rem, 3.5vw, 2.75rem)' }}>
             {t('products.title')}
           </h1>

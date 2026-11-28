@@ -23,7 +23,7 @@ export default function NotFound() {
           <Button to="/" variant="primary" icon={Home}>
             {t('notFound.backHome')}
           </Button>
-          <Button to="/products" variant="secondary">
+          <Button to="/products" variant="ghost">
             {t('notFound.browseCatalog')}
           </Button>
         </div>

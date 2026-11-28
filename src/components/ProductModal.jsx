@@ -92,11 +92,6 @@ export default function ProductModal({ product, initialOptionId, onClose }) {
           {/* Modal Right: Details & Options */}
           <div className="modal-body">
             <div>
-              {categoryName && (
-                <span className="badge" style={{ marginBottom: '0.75rem' }}>
-                  {categoryName}
-                </span>
-              )}
               <h2 id="modal-title" style={{ fontSize: '1.4rem', marginBottom: '0.35rem', lineHeight: '1.25' }}>
                 {currentTitle}
               </h2>
@@ -151,19 +146,13 @@ export default function ProductModal({ product, initialOptionId, onClose }) {
               {currentDescription}
             </p>
 
-            {/* Direct Call Buttons */}
+            {/* Direct Call Button (Single Primary Contact) */}
             <div className="modal-call-actions">
               <a 
                 href={`tel:${businessInfo.phone}`}
-                className="btn btn-primary btn-sm"
+                className="btn btn-primary"
               >
-                <Phone size={14} /> {t('nav.callNumber', { number: businessInfo.phoneDisplay })}
-              </a>
-              <a 
-                href={`tel:${businessInfo.secondaryPhone}`}
-                className="btn btn-secondary btn-sm"
-              >
-                <Phone size={14} /> {t('nav.callNumber', { number: businessInfo.secondaryPhoneDisplay })}
+                <Phone size={15} /> {t('nav.callNumber', { number: businessInfo.phoneDisplay })}
               </a>
             </div>
           </div>

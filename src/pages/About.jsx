@@ -4,9 +4,10 @@ import {
   Wrench, 
   Home as HomeIcon, 
   Briefcase, 
-  Edit3, 
   Layers, 
-  Check 
+  Check,
+  Phone,
+  ArrowRight
 } from 'lucide-react';
 import { businessInfo } from '../data/businessInfo';
 import SectionHeading from '../components/SectionHeading';
@@ -29,7 +30,6 @@ export default function About() {
       <section className="section section-warm" style={{ paddingBottom: '2.5rem' }}>
         <div className="container">
           <div className="about-hero">
-            <span className="section-eyebrow">{t('about.heroEyebrow')}</span>
             <h1 className="section-title">
               {t('about.heroTitle', { name: bName })}
             </h1>
@@ -47,7 +47,6 @@ export default function About() {
         <div className="container">
           <div className="about-preview-grid">
             <div className="about-preview-content">
-              <span className="section-eyebrow">{t('about.shopEyebrow')}</span>
               <h2 className="section-title">
                 {t('about.shopTitle')}
               </h2>
@@ -93,10 +92,6 @@ export default function About() {
 
           {/* Business Heritage Section */}
           <div className="history-card">
-            <div className="placeholder-notice">
-              <Edit3 size={14} />
-              <span>{t('about.philosophyBadge')}</span>
-            </div>
             <h3 style={{ fontSize: '1.25rem', marginBottom: '0.75rem' }}>
               {t('about.philosophyTitle')}
             </h3>
@@ -122,7 +117,6 @@ export default function About() {
       <section className="section section-warm">
         <div className="container">
           <SectionHeading
-            eyebrow={t('about.whoEyebrow')}
             title={t('about.whoTitle')}
             subtitle={t('about.whoSubtitle')}
             center
@@ -189,7 +183,6 @@ export default function About() {
         <div className="container">
           <div className="contact-cta-box">
             <div className="contact-cta-inner">
-              <span className="section-eyebrow">{t('about.ctaEyebrow')}</span>
               <h2 className="section-title">
                 {t('about.ctaTitle')}
               </h2>
@@ -198,10 +191,10 @@ export default function About() {
               </p>
 
               <div className="contact-cta-actions">
-                <Button to="/contact" variant="primary" size="lg">
+                <Button to="/contact" variant="primary" size="lg" icon={Phone}>
                   {t('about.ctaHoursBtn')}
                 </Button>
-                <Button to="/products" variant="secondary" size="lg">
+                <Button to="/products" variant="ghost" size="lg" icon={ArrowRight} iconPosition="right">
                   {t('about.ctaCatalogBtn')}
                 </Button>
               </div>

@@ -16,10 +16,6 @@ export default function CategoryCard({ category }) {
     ? category.description[language] 
     : category.description;
 
-  const badge = typeof category.badge === 'object' 
-    ? category.badge[language] 
-    : category.badge;
-
   const slug = category.slug || category.id;
   const linkTo = `/products?category=${encodeURIComponent(slug)}`;
 
@@ -32,7 +28,6 @@ export default function CategoryCard({ category }) {
           className="category-card-image"
           fallbackText={title}
         />
-        {badge && <span className="category-card-tag">{badge}</span>}
       </div>
 
       <div className="category-card-body">

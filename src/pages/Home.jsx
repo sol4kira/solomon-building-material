@@ -5,8 +5,8 @@ import {
   Store, 
   PhoneCall, 
   CheckCircle2, 
-  Sparkles,
-  Paintbrush
+  Paintbrush,
+  Phone
 } from 'lucide-react';
 import { businessInfo } from '../data/businessInfo';
 import { featuredCategories } from '../data/categories';
@@ -46,11 +46,6 @@ export default function Home() {
         <div className="container">
           <div className="hero-grid">
             <div className="hero-content">
-              <div className="hero-eyebrow">
-                <Sparkles size={16} />
-                <span>{t('home.heroEyebrow')}</span>
-              </div>
-
               <h1 className="hero-title">
                 {t('home.heroTitle')}
               </h1>
@@ -60,10 +55,10 @@ export default function Home() {
               </p>
 
               <div className="hero-actions">
-                <Button to="/products" variant="primary" size="lg" icon={ArrowRight} iconPosition="right">
+                <Button className="hero-cta" to="/products" variant="primary" size="lg" icon={ArrowRight} iconPosition="right">
                   {t('home.exploreProducts')}
                 </Button>
-                <Button to="/contact" variant="secondary" size="lg">
+                <Button className="hero-cta2" to="/contact" variant="ghost" size="lg" icon={Phone}>
                   {t('home.contactUs')}
                 </Button>
               </div>
@@ -111,7 +106,6 @@ export default function Home() {
       <section className="section section-white" aria-labelledby="categories-heading">
         <div className="container">
           <SectionHeading
-            eyebrow={t('home.categoriesEyebrow')}
             title={t('home.categoriesTitle')}
             subtitle={t('home.categoriesSubtitle')}
             center
@@ -137,7 +131,6 @@ export default function Home() {
       <section className="section section-warm" aria-labelledby="why-heading">
         <div className="container">
           <SectionHeading
-            eyebrow={t('home.whyEyebrow')}
             title={t('home.whyTitle', { name: brandShortName })}
             subtitle={t('home.whySubtitle')}
             center
@@ -197,7 +190,6 @@ export default function Home() {
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2.5rem', flexWrap: 'wrap', gap: '1rem' }}>
             <div>
-              <span className="section-eyebrow">{t('home.featuredEyebrow')}</span>
               <h2 className="section-title" id="featured-heading">{t('home.featuredTitle')}</h2>
               <p className="section-subtitle">{t('home.featuredSubtitle')}</p>
             </div>
@@ -233,7 +225,6 @@ export default function Home() {
             </div>
 
             <div className="about-preview-content">
-              <span className="section-eyebrow">{t('home.aboutPreviewEyebrow')}</span>
               <h2 className="section-title" id="about-preview-heading">
                 {t('home.aboutPreviewTitle')}
               </h2>
@@ -260,7 +251,6 @@ export default function Home() {
         <div className="container">
           <div className="contact-cta-box">
             <div className="contact-cta-inner">
-              <span className="section-eyebrow">{t('home.ctaEyebrow')}</span>
               <h2 className="section-title" id="cta-heading">
                 {t('home.ctaTitle')}
               </h2>
@@ -269,10 +259,10 @@ export default function Home() {
               </p>
 
               <div className="contact-cta-actions">
-                <Button to="/contact" variant="primary" size="lg">
+                <Button to="/contact" variant="primary" size="lg" icon={Phone}>
                   {t('home.ctaContactBtn')}
                 </Button>
-                <Button to="/products" variant="secondary" size="lg">
+                <Button to="/products" variant="ghost" size="lg" icon={ArrowRight} iconPosition="right">
                   {t('home.ctaCatalogBtn')}
                 </Button>
               </div>

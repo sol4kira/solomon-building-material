@@ -93,6 +93,7 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
+
 }
 
 /* Language Toggle Button */
@@ -102,10 +103,7 @@
   justify-content: center;
   gap: 0.35rem;
   padding: 0.45rem 0.85rem;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--color-border);
-  background-color: var(--color-white);
-  color: var(--color-primary);
+  border:none;
   font-family: var(--font-ethiopic);
   font-size: 0.875rem;
   font-weight: 700;
@@ -305,6 +303,7 @@
   align-items: center;
   margin-top: 0.5rem;
 }
+
 
 .hero-features {
   display: flex;
@@ -1262,9 +1261,7 @@
   margin-top: auto;
   padding-top: 1.5rem;
   border-top: 1px solid var(--color-border);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
+  display: flex;
 }
 
 .modal-call-actions .btn {
@@ -1401,10 +1398,10 @@
 }
 
 .contact-card {
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
@@ -1419,6 +1416,18 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.contact-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.contact-card-actions .btn {
+  width: auto;
 }
 
 .contact-card-title {

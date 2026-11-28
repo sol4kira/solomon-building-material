@@ -1,22 +1,27 @@
 :root {
-  /* Core Brand Colors */
-  --color-bg: #F4F0E8;                /* Warm ivory page background */
+  /* 60-30-10 Color Scheme */
+  /* 60% Dominant (Canvas / Clean Backgrounds / Surfaces) */
+  --color-bg: #FAF7F2;                /* Warm architectural ivory page canvas */
   --color-white: #FFFFFF;             /* Crisp clean white */
-  --color-text-main: #35291F;         /* Dark brown primary text & headings */
-  --color-text-secondary: #65574A;    /* Secondary warm brown for body & captions */
-  --color-text-light: #8A7B6E;        /* Subtle tertiary brown */
-  --color-primary: #70482F;           /* Primary button & brand highlight */
-  --color-primary-hover: #563622;     /* Darker brown on hover */
-  --color-primary-subtle: #EFE7DE;    /* Light tint for tags & badges */
-  --color-primary-border: #CBB9A8;    /* Soft primary border */
-  
-  /* Surface & Border Colors */
-  --color-border: #E2DDD2;            /* Light neutral border */
-  --color-border-subtle: #ECE8DE;     /* Very faint separation lines */
-  --color-surface: #FFFFFF;           /* Card & panel background */
-  --color-surface-warm: #FAF8F4;      /* Slightly warm card background */
-  --color-surface-alt: #EFEBE2;       /* Secondary neutral container */
-  --color-accent-gold: #AF844A;       /* Architectural warm metallic accent */
+  --color-surface: #FFFFFF;           /* Surface container */
+  --color-surface-warm: #F4EFE6;      /* Subtle warm surface */
+  --color-surface-alt: #EFE8DD;       /* Neutral divider / background accent */
+  --color-border: #E5DFD5;            /* Soft structural border */
+  --color-border-subtle: #EFEBE3;     /* Faint separation lines */
+
+  /* 30% Secondary Brand Color (Structure / Dark Timber Wood / Core Typography) */
+  --color-text-main: #2D2118;         /* Deep rich espresso timber */
+  --color-text-secondary: #5C4C3E;    /* Warm walnut brown for body & captions */
+  --color-text-light: #857465;        /* Tertiary soft timber tone */
+  --color-brand-wood: #2D2118;        /* Core timber brand accent */
+
+  /* 10% Vibrant 3rd Color (High-Energy Vibrant Accent for CTAs & Focal Points) */
+  --color-primary: #D4541B;           /* Vibrant architectural terracotta-orange */
+  --color-primary-hover: #BA4512;     /* Deepened vibrant terracotta on hover */
+  --color-primary-subtle: #FDF1EA;    /* Soft 10% tint for highlights */
+  --color-primary-border: #F7C6B0;    /* Soft vibrant border */
+  --color-accent-vibrant: #D4541B;    /* Explicit vibrant accent */
+  --color-accent-gold: #AF844A;       /* Auxiliary metallic accent */
   --color-accent-subtle: #F5EFE4;
 
   /* Typography */
@@ -33,10 +38,11 @@
   --radius-full: 9999px;
 
   /* Elevation & Shadows */
-  --shadow-subtle: 0 2px 8px rgba(53, 41, 31, 0.04);
-  --shadow-sm: 0 4px 12px rgba(53, 41, 31, 0.06);
-  --shadow-md: 0 8px 24px rgba(53, 41, 31, 0.08);
-  --shadow-lg: 0 16px 40px rgba(53, 41, 31, 0.12);
+  --shadow-subtle: 0 2px 8px rgba(45, 33, 24, 0.04);
+  --shadow-sm: 0 4px 12px rgba(45, 33, 24, 0.06);
+  --shadow-md: 0 8px 24px rgba(45, 33, 24, 0.08);
+  --shadow-lg: 0 16px 40px rgba(45, 33, 24, 0.12);
+  --shadow-vibrant: 0 4px 16px rgba(212, 84, 27, 0.25);
 
   /* Layout */
   --max-width: 1220px;

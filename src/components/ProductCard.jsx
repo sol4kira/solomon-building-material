@@ -38,7 +38,6 @@ export default function ProductCard({ product, onSelect }) {
           className="product-card-image"
           fallbackText={categoryName}
         />
-        {categoryName && <span className="product-card-category">{categoryName}</span>}
 
         {hasOptions && (
           <span className="product-card-options-pill" title={t('common.optionsCount', { count: options.length })}>
@@ -84,9 +83,7 @@ export default function ProductCard({ product, onSelect }) {
             fullWidth
             onClick={() => onSelect && onSelect(product)}
           >
-            {hasOptions 
-              ? t('common.viewDetailsWithOptions', { count: options.length }) 
-              : t('common.viewDetails')}
+            {t('common.viewDetails')}
           </Button>
         </div>
       </div>

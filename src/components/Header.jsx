@@ -73,15 +73,7 @@ export default function Header() {
           </button>
 
           <div className="header-cta">
-            <a 
-              href={`tel:${businessInfo.phone}`} 
-              className="btn btn-secondary btn-sm"
-              aria-label={t('nav.callNumber', { number: businessInfo.phoneDisplay })}
-            >
-              <Phone size={15} />
-              <span>{businessInfo.phoneDisplay}</span>
-            </a>
-            <Button to="/contact" variant="primary" size="sm">
+            <Button className="headerBtn" to="/contact" variant="primary" size="sm">
               {t('nav.contactShop')}
             </Button>
           </div>
@@ -172,7 +164,7 @@ export default function Header() {
             </Button>
             <Button
               href={`tel:${businessInfo.secondaryPhone}`}
-              variant="secondary"
+              variant="ghost"
               icon={Phone}
               fullWidth
               onClick={closeMenu}
