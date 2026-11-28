@@ -11,23 +11,23 @@ export const businessInfo = {
   // Business Identity
   name: {
     en: "Solomon Building Materials",
-    am: "Solomon Building Materials" // TODO: translate
+    am: "ሰለሞን ህንፃ መሳሪያ" // TODO: translate
   },
   shortName: {
     en: "Solomon",
-    am: "Solomon" // TODO: translate
+    am: "ሰለሞን" // TODO: translate
   },
   tagline: {
     en: "BUILDING MATERIALS",
-    am: "BUILDING MATERIALS" // TODO: translate
+    am: "ህንፃ መሳሪያ" // TODO: translate
   },
   subtitle: {
     en: "Furniture Boards, UV Panels, Edge Banding, Wood Paints & Hardware",
-    am: "Furniture Boards, UV Panels, Edge Banding, Wood Paints & Hardware" // TODO: translate
+    am: "የMDF እና እንጨት Boards, UV ፓኔሎች, ጠርዝ ማሳመሪያዎች, የእንጨት ቀለሞች እና መገጣጠሚያዎች" // TODO: translate
   },
   description: {
     en: "A trusted family-owned shop providing MDF boards, UV decorative panels, PVC and UV edge banding, wood paints, adhesives and furniture hardware and accessories.",
-    am: "A trusted family-owned shop providing MDF boards, UV decorative panels, PVC and UV edge banding, wood paints, adhesives and furniture hardware and accessories." // TODO: translate
+    am: "በቤተሰብ የሚመራና በደንበኞቹ የታመነ መደብር። የMDF ቦርዶች፣የእንጨት ቦርዶች፣UV ፓነሎች፣ የPVC እና UV የጠርዝ ማስዋቢያዎች፣ የእንጨት ቀለሞች፣ ማጣበቂያዎች፣ የቤት ዕቃ መገጣጠሚያዎችና ተያያዥ መለዋወጫዎችን እናቀርባለን።" // TODO: translate
   },
 
   // Contact Details (Language-independent)

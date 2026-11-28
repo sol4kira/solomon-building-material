@@ -15,11 +15,11 @@ export const featuredCategories = [
     slug: "mdf-wood-boards",
     title: {
       en: "MDF & Wood Boards",
-      am: "MDF & Wood Boards" // TODO: translate
+      am: "የMDF & የእንጨት ቦርድ" // TODO: translate
     },
     description: {
       en: "Raw MDF, laminated and different thickness",
-      am: "Raw MDF, laminated and different thickness" // TODO: translate
+      am: "ልሙጥ MDF፣ laminate የለበሰ እና ይተለያይ ወፍረት" // TODO: translate
     },
     image: mdfRawBoardImg,
     badge: {
@@ -32,16 +32,16 @@ export const featuredCategories = [
     slug: "edge-banding",
     title: {
       en: "Edge Banding (PVC & UV)",
-      am: "Edge Banding (PVC & UV)" // TODO: translate
+      am: "ጠርዝ ማሳመሪያ"// TODO: translate
     },
     description: {
       en: "Standard PVC edge banding and mirror high-gloss UV edge banding color-matched for decorative panels.",
-      am: "Standard PVC edge banding and mirror high-gloss UV edge banding color-matched for decorative panels." // TODO: translate
+      am: "ለጌጣጌጥ ፓነሎች ቀለም ተስማሚ የሆኑ መደበኛ የPVC የጠርዝ ማስዋቢያዎችን እና አንጸባርቂ ከፍተኛ ጥራት ያላቸውን UV የጠርዝ ማስዋቢያዎችን እናቀርባለን።" // TODO: translate
     },
     image: edgeBindingPvcImg,
     badge: {
       en: "Finishing",
-      am: "Finishing" // TODO: translate
+      am: "ማጠናቀቂያ" // TODO: translate
     }
   },
   {
@@ -49,16 +49,16 @@ export const featuredCategories = [
     slug: "wood-paints-adhesives",
     title: {
       en: "Wood Paints & Adhesives",
-      am: "Wood Paints & Adhesives" // TODO: translate
+      am: "የእንጨት ቀለሞች እና ማታበኪያዎች" // TODO: translate
     },
     description: {
       en: "Adhesives, Wood Glues, and Wood Paints",
-      am: "Adhesives, Wood Glues, and Wood Paints" // TODO: translate
+      am: "የእንጨት ማጣበቂያዎች እና ቀለሞች" // TODO: translate
     },
     image: midoSealerImg,
     badge: {
       en: "Paints & Glue",
-      am: "Paints & Glue" // TODO: translate
+      am: "ማጣበቂያዎች እና ቀለሞች" // TODO: translate
     }
   },
   {
@@ -66,11 +66,11 @@ export const featuredCategories = [
     slug: "hinges-sliders",
     title: {
       en: "Hinges & Sliders",
-      am: "Hinges & Sliders" // TODO: translate
+      am: "ማጠፍያ እና ማንሸራተችዎት" // TODO: translate
     },
     description: {
       en: "Concealed hydraulic soft-close hinges and heavy-duty telescopic ball-bearing drawer runners.",
-      am: "Concealed hydraulic soft-close hinges and heavy-duty telescopic ball-bearing drawer runners." // TODO: translate
+      am: "በዝግታ የሚዘጉ የተደበቁ ማጠፊያዎች እና ለስላሳ እንቅስቃሴ ያላቸው የመሳቢያ ማንሸራተቻዎች።" // TODO: translate
     },
     image: hingeHydraulicImg,
     badge: {
@@ -83,11 +83,11 @@ export const featuredCategories = [
     slug: "handles-accessories",
     title: {
       en: "Handles & Accessories",
-      am: "Handles & Accessories" // TODO: translate
+      am: "እጀታዎች እና አክሰሰሪዎች " // TODO: translate
     },
     description: {
       en: "Modern drawer handles, silver aluminum pulls, and cabinet accessories.",
-      am: "Modern drawer handles, silver aluminum pulls, and cabinet accessories." // TODO: translate
+      am: "ዘመናዊ የመሳብያ እጀታዎችህ እና አሰሰሪዎች." // TODO: translate
     },
     image: drawerHandlesImg,
     badge: {
@@ -100,16 +100,16 @@ export const featuredCategories = [
     slug: "door-handle",
     title: {
       en: "Main Gate & Internal Door Handles",
-      am: "Main Gate & Internal Door Handles" // TODO: translate
+      am: "የዋና በር መግቢያ እና የ ወስት በር መግቢያ እጀታዎች።" // TODO: translate
     },
     description: {
       en: "Decorative and quality door handle for both external and internal doors.",
-      am: "Decorative and quality door handle for both external and internal doors." // TODO: translate
+      am: "ወበት እና ተራት ያላችው የ በር እጀታዎች" // TODO: translate
     },
     image: mainGate,
     badge: {
       en: "Door Handle",
-      am: "Door Handle" // TODO: translate
+      am: "የበር እጀታዎች" // TODO: translate
     }
   }
 ];
@@ -120,7 +120,7 @@ export const productCategories = [
     slug: "all",
     name: {
       en: "All",
-      am: "All" // TODO: translate
+      am: "ሁሉንም" // TODO: translate
     }
   },
   {
@@ -128,7 +128,7 @@ export const productCategories = [
     slug: "mdf-wood-boards",
     name: {
       en: "MDF & Wood Boards",
-      am: "MDF & Wood Boards" // TODO: translate
+      am: "የMDF & የእንጨት ቦርዶች" // TODO: translate
     }
   },
   {
@@ -136,7 +136,7 @@ export const productCategories = [
     slug: "edge-banding",
     name: {
       en: "Edge Banding (PVC & UV)",
-      am: "Edge Banding (PVC & UV)" // TODO: translate
+      am: "ጠርዝ ማሳመሪያዎት (PVC & UV)" // TODO: translate
     }
   },
   {
@@ -144,7 +144,7 @@ export const productCategories = [
     slug: "wood-paints-adhesives",
     name: {
       en: "Wood Paints & Adhesives",
-      am: "Wood Paints & Adhesives" // TODO: translate
+      am: "የእንጨት ቀለም እና ማጣበኪያዎች" // TODO: translate
     }
   },
   {
@@ -152,7 +152,7 @@ export const productCategories = [
     slug: "hinges-sliders",
     name: {
       en: "Hinges & Sliders",
-      am: "Hinges & Sliders" // TODO: translate
+      am: "ማተፍያ እና ማንሸራተቻ" // TODO: translate
     }
   },
   {
@@ -160,7 +160,7 @@ export const productCategories = [
     slug: "handles-accessories",
     name: {
       en: "Handles & Accessories",
-      am: "Handles & Accessories" // TODO: translate
+      am: "እጀታዎት እና አክሰሰሪዎች" // TODO: translate
     }
   },
   {
@@ -168,7 +168,7 @@ export const productCategories = [
     slug: "door-handle",
     name: {
       en: "Main Gate & Internal Door Handles",
-      am: "Main Gate & Internal Door Handles" // TODO: translate
+      am: "የዋና በር መግቢያ እና የ ወስት በር መግቢያ እጀታዎች።" // TODO: translate
     }
   }
 ];

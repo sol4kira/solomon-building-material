@@ -51,13 +51,13 @@ export const en = {
   "home.whyEyebrow": "Showroom Advantages",
   "home.whyTitle": "Why Choose {name}",
   "home.whySubtitle": "Supplying interior designers, carpenters, and contractors with dependable materials.",
-  "home.whyMakersTitle": "Range for Furniture Makers",
+  "home.whyMakersTitle": "For Producers.",
   "home.whyMakersDesc": "From raw MDF boards to decorative UV marble boards, PVC edge banding, and joinery hardware.",
   "home.whyPaintsTitle": "Wood Paints & Adhesives",
-  "home.whyPaintsDesc": "We supply sanding siller, clear lacquer, adhesive, and high-strength cola wood glue directly for workshop needs.",
+  "home.whyPaintsDesc": "We supply sanding Sealer, clear lacquer, adhesive, and high-strength wood glue directly for workshop needs.",
   "home.whyShopTitle": "A Shop to Visit",
-  "home.whyShopDesc": "Inspect physical board finishes, edge profile samples, and runner smooth glide in person at our showroom.",
-  "home.whyContactTitle": "Direct contact",
+  "home.whyShopDesc": "Inspect board finishes, edge profile samples, and runner smooth glide in person at our showroom.",
+  "home.whyContactTitle": "Direct Contact",
   "home.whyContactDesc": "Call {phone1} or {phone2} for direct contact.",
 
   "home.featuredEyebrow": "Sample Selection",
@@ -66,9 +66,9 @@ export const en = {
   "home.viewCompleteCatalog": "View Complete Catalog",
 
   "home.aboutPreviewEyebrow": "Our Story",
-  "home.aboutPreviewTitle": "Dedicated to Furniture Makers & interior designers",
+  "home.aboutPreviewTitle": "Dedicated to Furniture Makers & Interior Mesigners",
   "home.aboutPreviewP1": "{name} is a family-owned building materials shop founded to provide furniture makers, interior designers, contractors, and home DIYers with honest guidance and quality materials.",
-  "home.aboutPreviewP2": "Whether you need high-grade MDF boards, UV panels, various adhesives. we can provide reliable stokes and delivery.",
+  "home.aboutPreviewP2": "Whether you need high-grade MDF boards, UV panels, various adhesives. We can provide reliable stocks and delivery.",
   "home.aboutPreviewBtn": "About {name}",
 
   "home.ctaEyebrow": "Get In Touch",
@@ -80,7 +80,7 @@ export const en = {
   // Products Page
   "products.eyebrow": "Catalog & Showroom Selection",
   "products.title": "Our Products",
-  "products.subtitle": "Explore our curated selection of MDF & wood boards, UV decorative panels, PVC & UV edge banding, wood paints and Furniture hardware and accessories . Contact us on WhatsApp (+{whatsapp}) or call {phone1} / {phone2} for stock availability.",
+  "products.subtitle": "Explore our curated selection of MDF & wood boards, UV decorative panels, PVC & UV edge banding, wood paints and Furniture hardware and accessories. Contact us on WhatsApp (+{whatsapp}) or call {phone1} / {phone2} for stock availability.",
   "products.searchPlaceholder": "Search by material name, category, or spec (e.g. 18mm, hinge, UV)...",
   "products.searchAria": "Search materials and hardware",
   "products.searchClear": "Clear search query",

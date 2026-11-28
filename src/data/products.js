@@ -41,8 +41,8 @@ export const products = [
     },
     featured: true,
     description: {
-      en: "High-density raw and moisture-resistant engineered fiberboards. Smooth, stable, and ready for precision cutting, joinery, and painting.",
-      am: "High-density raw and moisture-resistant engineered fiberboards. Smooth, stable, and ready for precision cutting, joinery, and painting." // TODO: translate
+      en: "Raw and laminated . ለትክክለኛ መቁረጥ፣ ለመገጣጠም እና ለቀለም ሥራ ዝግጁ የሆኑ፣ ለስላሳ ገጽታና ጥሩ ጥንካሬ ያላቸው።",
+      am: "ልሙጥ እና ላሚናተድ  .  " // TODO: translate
     },
     image: mdfRawBoardImg,
     options: [
@@ -50,14 +50,14 @@ export const products = [
         id: "mdf-raw-standard",
         name: {
           en: "Standard Raw MDF Board",
-          am: "Standard Raw MDF Board" // TODO: translate
+          am: "ልሙጥ MDF ቦርድ" // TODO: translate
         },
         image: mdfRawBoardImg,
         description: {
           en: "High-density raw medium-density fiberboard with a smooth sanded surface. Perfect for CNC cutting, custom carpentry, shelving, and painted furniture projects.",
-          am: "High-density raw medium-density fiberboard with a smooth sanded surface. Perfect for CNC cutting, custom carpentry, shelving, and painted furniture projects." // TODO: translate
-        }
-      }
+          am: "ከፍተኛ ጥግግት ያለው፣ ያልተሸፈነና በማሸዋ የተለሰለሰ የMDF ቦርድ። በCNC ለመቆራረጥ የሚመቹ እና ለሁሉም የእንጨት ሥራዎች እና በቀለም ለሚጠናቀቁ የቤት ዕቃዎች ሥራዎች ተስማሚ ነው።" // TODO: translate
+        },
+      },
     ]
   },
 
@@ -66,8 +66,8 @@ export const products = [
     id: "uv-boards",
     categoryId: "mdf-wood-boards",
     name: {
-      en: "UV Decorative Boards",
-      am: "UV Decorative Boards" // TODO: translate
+      en: "Wood Boards",
+      am: "የእንጨት ቦርዶች" // TODO: translate
     },
     featured: true,
     description: {
